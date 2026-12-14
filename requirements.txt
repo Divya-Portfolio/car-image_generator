@@ -1,0 +1,12 @@
+google-genai
+pillow
+python-dotenv
+streamlit
+pandas
+requests
+openai
+opencv-python-headless
+numpy
+torch
+plotly
+transformers

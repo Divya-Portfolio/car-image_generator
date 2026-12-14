@@ -1,0 +1,52 @@
+[
+    {
+        "id": "loc_001",
+        "name": "Arashiyama Bamboo Grove, Japan",
+        "latitude": 35.0118,
+        "longitude": 135.6681,
+        "description": "Dense, towering green bamboo stalks with soft sunlight filtering through the canopy, creating a serene and mystical atmosphere.",
+        "category": "scenic",
+        "radius_km": 1.0,
+        "created_at": "2026-02-17T09:00:00Z"
+    },
+    {
+        "id": "loc_002",
+        "name": "Golden Gate Bridge, USA",
+        "latitude": 37.8199,
+        "longitude": -122.4783,
+        "description": "The iconic orange suspension bridge shrouded in morning fog, with the deep blue Pacific Ocean below and the San Francisco skyline in the distance.",
+        "category": "landmark",
+        "radius_km": 1.0,
+        "created_at": "2026-02-17T09:00:00Z"
+    },
+    {
+        "id": "loc_003",
+        "name": "Santorini Caldera, Greece",
+        "latitude": 36.3932,
+        "longitude": 25.4615,
+        "description": "White-washed buildings with blue domes perched on a volcanic cliffside overlooking the azure Aegean Sea at sunset.",
+        "category": "scenic",
+        "radius_km": 1.0,
+        "created_at": "2026-02-17T09:00:00Z"
+    },
+    {
+        "id": "loc_004",
+        "name": "Swiss Alps, Switzerland",
+        "latitude": 46.8182,
+        "longitude": 8.2275,
+        "description": "Snow-capped mountain peaks, lush green valleys with pine trees, and a winding mountain road under a clear blue sky.",
+        "category": "scenic",
+        "radius_km": 1.0,
+        "created_at": "2026-02-17T09:00:00Z"
+    },
+    {
+        "id": "loc_005",
+        "name": "Neon Tokyo Streets, Japan",
+        "latitude": 35.6762,
+        "longitude": 139.6503,
+        "description": "Vibrant city streets at night with glowing neon signs, wet pavement reflecting bright colors, and futuristic urban architecture.",
+        "category": "urban",
+        "radius_km": 1.0,
+        "created_at": "2026-02-17T09:00:00Z"
+    }
+]
